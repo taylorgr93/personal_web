@@ -62,6 +62,7 @@ export const skillCategories = [
       { name: "Linux CLI", years: 4 },
       { name: "EC2 AWS", years: 1 },
       { name: "S3 AWS", years: 1 },
+      { name: "CloudFront AWS", years: 1 },
       { name: "Lambda AWS", years: 1 },
       { name: "API Gateway AWS", years: 1 },
       { name: "CloudWatch AWS", years: 1 },
