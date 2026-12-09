@@ -13,7 +13,7 @@ const ProjectSingle = ({ id, title, category, image, description, technologies, 
         delay: 0.15,
       }}
     >
-      <div className="rounded-xl shadow-lg hover:shadow-xl cursor-pointer mb-10 sm:mb-0 bg-secondary-light dark:bg-ternary-dark flex flex-col h-full">
+      <div className="rounded-xl shadow-lg hover:shadow-xl cursor-pointer mb-10 sm:mb-0 bg-secondary-light dark:bg-ternary-dark flex flex-col h-full transition-all duration-300 ease-out motion-safe:hover:-translate-y-2">
         <Link to={`/projects/single-project/${id}`} aria-label={title}>
           <img
             src={image}
