@@ -2,7 +2,12 @@ import { useLocation } from "react-router-dom";
 import { motion } from "framer-motion";
 import SEO from "../components/SEO";
 import { EducationComponent } from "../components/education/EducationComponent";
+import { CertificationsComponent } from "../components/education/CertificationsComponent";
 import { education } from "../data/educationData";
+import {
+  certifications,
+  certificationsHeading,
+} from "../data/certificationsData";
 
 const Education = () => {
   const location = useLocation();
@@ -36,6 +41,10 @@ const Education = () => {
         className="container mx-auto"
       >
         <EducationComponent education={education} />
+        <CertificationsComponent
+          heading={certificationsHeading}
+          certifications={certifications}
+        />
       </motion.div>
     </>
   );
