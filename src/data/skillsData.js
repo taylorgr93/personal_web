@@ -2,7 +2,7 @@ export const skillCategories = [
   {
     category: "Languages",
     skills: [
-      { name: "JavaScript", years: 6 },
+      { name: "JavaScript", years: 7 },
       { name: "TypeScript", years: 4 },
       { name: "Python", years: 2 },
       { name: "C#", years: 2 },
@@ -29,10 +29,11 @@ export const skillCategories = [
   {
     category: "Backend",
     skills: [
-      { name: "Node.js", years: 6 },
-      { name: "Express.js", years: 4 },
+      { name: "Node.js", years: 7 },
+      { name: "Express.js", years: 5 },
       { name: "NestJS", years: 2 },
       { name: "RESTful API", years: 5 },
+      { name: "Swagger/OpenAPI", years: 1 },
       { name: "ASP.NET Core", years: 1 },
       { name: ".NET", years: 2 },
       { name: "Passport.js", years: 1 },
@@ -54,18 +55,22 @@ export const skillCategories = [
   {
     category: "DevOps & Cloud",
     skills: [
-      { name: "Docker", years: 4 },
-      { name: "Docker Compose", years: 4 },
-      { name: "Git", years: 5 },
-      { name: "GitLab CI/CD", years: 2 },
+      { name: "Docker", years: 5 },
+      { name: "Docker Compose", years: 5 },
+      { name: "Git", years: 7 },
+      { name: "GitLab CI/CD", years: 3 },
       { name: "GitHub Actions (CI, npm publish)", years: 2 },
-      { name: "Linux CLI", years: 4 },
+      { name: "Linux CLI", years: 5 },
+      { name: "Ubuntu", years: 7 },
       { name: "EC2 AWS", years: 1 },
       { name: "S3 AWS", years: 1 },
       { name: "CloudFront AWS", years: 1 },
       { name: "Lambda AWS", years: 1 },
       { name: "API Gateway AWS", years: 1 },
       { name: "CloudWatch AWS", years: 1 },
+      { name: "DynamoDB AWS", years: 1 },
+      { name: "IAM AWS", years: 1 },
+      { name: "AWS CLI", years: 1 },
       { name: "Prometheus", years: 1 },
       { name: "Grafana", years: 1 },
       { name: "Loki", years: 1 },
@@ -74,7 +79,7 @@ export const skillCategories = [
   {
     category: "Hardware/IoT",
     skills: [
-      { name: "Raspberry Pi", years: 1 },
+      { name: "Raspberry Pi", years: 3 },
       { name: "GPIO", years: 1 },
       { name: "LUKS", years: 1 },
     ],
