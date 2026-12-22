@@ -5,7 +5,7 @@ import {
   FiLinkedin,
   FiMessageSquare,
 } from "react-icons/fi";
-import { FaWhatsapp } from "react-icons/fa";
+import { FaNpm, FaWhatsapp } from "react-icons/fa";
 import { useLocation } from "react-router-dom";
 import {
   CONTACT_EMAIL,
@@ -35,6 +35,13 @@ const primaryContacts = [
     name: "@ctgonzalez",
     icon: <FiGitlab />,
     link: "https://gitlab.com/ctgonzalez",
+  },
+  {
+    id: 4,
+    label: "npm",
+    name: "@taylorgr",
+    icon: <FaNpm />,
+    link: "https://www.npmjs.com/~taylorgr",
   },
 ];
 
@@ -73,7 +80,7 @@ const AppFooter = () => {
             Let&apos;s work together
           </h2>
 
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-12 max-w-3xl mx-auto">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-12 max-w-4xl mx-auto">
             {primaryContacts.map((contact) => (
               <a
                 key={contact.id}
@@ -81,12 +88,12 @@ const AppFooter = () => {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex flex-col items-center p-6 rounded-xl border border-gray-200 dark:border-ternary-dark bg-secondary-light dark:bg-ternary-dark hover:shadow-lg hover:border-indigo-300 dark:hover:border-indigo-600 transition-all duration-300"
-                aria-label={`Contact via ${contact.label}`}
+                aria-label={`${contact.label}: ${contact.name}`}
               >
                 <span className="text-3xl text-indigo-500 dark:text-indigo-400 mb-3">
                   {contact.icon}
                 </span>
-                <span className="font-general-semibold text-sm text-gray-400 dark:text-gray-500 uppercase tracking-wide mb-1">
+                <span className="font-general-semibold text-sm text-gray-500 dark:text-gray-400 uppercase tracking-wide mb-1">
                   {contact.label}
                 </span>
                 <span className="font-general-medium text-sm text-ternary-dark dark:text-ternary-light text-center">
